@@ -1,0 +1,17 @@
+/output/
+/models/
+/.github/modernize/
+/.DS_Store
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+/.venv/
+/.env
+/.env.*
+/samples/*
+!/samples/c101-rev-a.pdf
+!/samples/c101-rev-b.pdf
+!/samples/c101-symbol-legend.png
